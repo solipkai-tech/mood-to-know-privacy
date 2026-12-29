@@ -5,45 +5,52 @@ body{margin:0;background:#fff7ee;color:#2b1a4a;font:400 17px/1.75 "Leelawadee UI
 main{max-width:720px;margin:0 auto;padding:48px 22px 72px}h1{font-size:30px;line-height:1.35;margin:0 0 6px}h2{font-size:20px;margin:34px 0 6px}p,ul{margin:8px 0}ul{padding-left:22px}li{margin:6px 0}a{color:#5b3fc4}.d{color:#6e5f86}hr{border:0;border-top:1.5px solid #ecdccb;margin:52px 0 40px}
 </style></head><body><main>
 <h1>นโยบายความเป็นส่วนตัว</h1>
-<p class="d">แอป Mood to Know Bot · มีผลตั้งแต่ 28 ธันวาคม 2569 · <a href="#en">English</a></p>
-<p>Mood to Know Bot เป็นเครื่องมือส่วนตัวของผู้ดูแลเพจ ใช้ส่งคลิปวิดีโอและข้อความจากคอมพิวเตอร์ของผู้ดูแลขึ้นเพจ Facebook ที่ตนดูแล แอปนี้ไม่ได้เปิดให้บุคคลทั่วไปเข้าสู่ระบบหรือใช้งาน</p>
+<p class="d">แอป Mood to Know Bot · มีผลตั้งแต่ 29 ธันวาคม 2569 · <a href="#en">English</a></p>
+<p>Mood to Know Bot เป็นเครื่องมือส่วนตัวของผู้ดูแลเพจ ใช้ส่งคลิปวิดีโอและข้อความจากคอมพิวเตอร์ของผู้ดูแลขึ้นเพจ Facebook บัญชี Instagram ที่ผูกกับเพจ และช่อง YouTube ที่ตนดูแล ในหน้าอนุญาตของ Google แอปนี้ใช้ชื่อ Mood To Know แอปนี้ไม่ได้เปิดให้บุคคลทั่วไปเข้าสู่ระบบหรือใช้งาน</p>
 
 <h2>ข้อมูลที่แอปใช้</h2>
 <ul>
 <li>ชื่อและรหัสของเพจที่ผู้ดูแลเลือกเชื่อม รวมถึงสิทธิ์ที่ผู้ดูแลมีในเพจนั้น</li>
 <li>กุญแจเข้าถึงเพจ (Page access token) ที่ Facebook ออกให้หลังผู้ดูแลอนุญาต</li>
-<li>คลิป ข้อความโพสต์ และคอมเมนต์ที่ผู้ดูแลสั่งส่ง</li>
+<li>ชื่อและรหัสของบัญชี Instagram ที่ผูกกับเพจ</li>
+<li>ชื่อและรหัสของช่อง YouTube, Client ID, Client secret และกุญแจต่ออายุ (refresh token) ที่ Google ออกให้หลังผู้ดูแลอนุญาต</li>
+<li>คลิป ภาพปก ข้อความโพสต์ และคอมเมนต์ที่ผู้ดูแลสั่งส่ง</li>
 <li>สถานะ รหัส และลิงก์ของโพสต์ที่ส่งผ่านแอป</li>
 </ul>
 <p>แอปไม่เก็บชื่อ โปรไฟล์ ข้อความ หรือคอมเมนต์ของผู้ติดตามและผู้ชมเพจ สิทธิ์อ่านเนื้อหาบนเพจขอไว้เพื่อให้แอปใส่คอมเมนต์แหล่งอ้างอิงใต้โพสต์ของเพจเองได้เท่านั้น</p>
 
+<h2>การใช้ YouTube</h2>
+<p>แอปใช้ YouTube API Services เพื่ออัปโหลดคลิปและภาพปกที่ผู้ดูแลกดสั่ง ดูชื่อช่องที่เชื่อม และตรวจว่าคลิปขึ้นสำเร็จหรือไม่เท่านั้น แอปไม่อ่านข้อมูลผู้ชมหรือผู้ติดตามของช่อง การใช้ YouTube อยู่ภายใต้<a href="https://www.youtube.com/t/terms">ข้อกำหนดของ YouTube</a> และ<a href="https://policies.google.com/privacy">นโยบายความเป็นส่วนตัวของ Google</a></p>
+
 <h2>แอปนำข้อมูลไปทำอะไร</h2>
-<p>ใช้เพื่อแสดงรายชื่อเพจให้เลือก ส่งคลิปและคอมเมนต์ตามที่ผู้ดูแลกดสั่ง และตรวจว่าโพสต์สำเร็จหรือไม่ ไม่ใช้เพื่อโฆษณา ไม่ใช้สร้างโปรไฟล์บุคคล และไม่ขายข้อมูล</p>
+<p>ใช้เพื่อแสดงรายชื่อเพจและช่องที่เชื่อม ส่งคลิปและคอมเมนต์ตามที่ผู้ดูแลกดสั่ง และตรวจว่าโพสต์สำเร็จหรือไม่ ไม่ใช้เพื่อโฆษณา ไม่ใช้สร้างโปรไฟล์บุคคล และไม่ขายข้อมูล</p>
 
 <h2>ข้อมูลเก็บไว้ที่ไหน</h2>
 <ul>
 <li>เก็บในคอมพิวเตอร์ของผู้ดูแลเท่านั้น แอปไม่มีเซิร์ฟเวอร์กลาง</li>
-<li>กุญแจเข้าถึงเพจถูกเข้ารหัสด้วยบัญชี Windows ของผู้ดูแล</li>
-<li>App secret และโทเค็นส่วนตัวที่ใช้ตอนเชื่อมเพจไม่ถูกบันทึกไว้</li>
+<li>กุญแจเข้าถึงเพจ รวมถึง Client secret และกุญแจต่ออายุของ Google ถูกเข้ารหัสด้วยบัญชี Windows ของผู้ดูแล</li>
+<li>App secret ของ Meta และโทเค็นส่วนตัวที่ใช้ตอนเชื่อมเพจไม่ถูกบันทึกไว้</li>
 </ul>
 
 <h2>การส่งข้อมูลให้ผู้อื่น</h2>
 <ul>
-<li><b>Meta (Facebook):</b> รับคลิป ข้อความ และคอมเมนต์ที่ผู้ดูแลสั่งโพสต์ ตาม<a href="https://www.facebook.com/privacy/policy/">นโยบายของ Meta</a></li>
-<li><b>Anthropic (Claude):</b> ช่วยร่างข้อความโพสต์จากบทคลิปและข้อความร่างของผู้ดูแล แอปไม่ส่งกุญแจเพจหรือข้อมูลผู้ติดตามไปให้</li>
+<li><b>Google (YouTube):</b> รับคลิป ภาพปก ชื่อคลิป และคำอธิบายที่ผู้ดูแลสั่งโพสต์ ตาม<a href="https://policies.google.com/privacy">นโยบายของ Google</a></li>
+<li><b>Meta (Facebook และ Instagram):</b> รับคลิป ภาพปก ข้อความ และคอมเมนต์ที่ผู้ดูแลสั่งโพสต์ ตาม<a href="https://www.facebook.com/privacy/policy/">นโยบายของ Meta</a></li>
+<li><b>Anthropic (Claude):</b> ช่วยร่างข้อความโพสต์จากบทคลิปและข้อความร่างของผู้ดูแล แอปไม่ส่งกุญแจ ข้อมูลที่ได้จาก YouTube หรือข้อมูลผู้ติดตามไปให้</li>
 </ul>
 <p>นอกจากนี้แอปไม่ส่งข้อมูลให้ผู้อื่น เว้นแต่กฎหมายกำหนด</p>
 
 <h2>ระยะเวลาเก็บข้อมูล</h2>
-<p>กุญแจเพจเก็บไว้จนกว่าผู้ดูแลจะเอาเพจออก ส่วนข้อความร่างและลิงก์โพสต์เก็บไว้ในเครื่องจนกว่าผู้ดูแลจะลบ</p>
+<p>กุญแจเก็บไว้จนกว่าผู้ดูแลจะเอาเพจหรือช่องนั้นออก ส่วนข้อความร่างและลิงก์โพสต์เก็บไว้ในเครื่องจนกว่าผู้ดูแลจะลบ</p>
 
 <h2 id="delete">วิธีลบข้อมูลและยกเลิกสิทธิ์</h2>
 <ol>
 <li>ในโปรแกรม เปิด <b>ตั้งค่า</b> แล้วกด <b>เอาออก</b> ที่เพจนั้นสองครั้ง กุญแจของเพจจะถูกลบจากเครื่อง</li>
 <li>ใน Facebook เปิดการตั้งค่าบัญชี ไปที่ส่วนแอพและเว็บไซต์ หรือการผสานการทำงานกับธุรกิจ แล้วลบ Mood to Know Bot เพื่อยกเลิกสิทธิ์</li>
+<li>สำหรับ YouTube เปิด <b>ตั้งค่า</b> แล้วกด <b>เอาออก</b> ที่ช่องสองครั้ง กุญแจจะถูกลบและแอปจะแจ้ง Google ให้ยกเลิกสิทธิ์ หรือยกเลิกเองได้ที่ <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a></li>
 <li>ถ้าต้องการลบข้อความร่างและลิงก์โพสต์ที่เก็บไว้ด้วย ให้ลบไฟล์ <code>posts.json</code> ในโฟลเดอร์ของโปรแกรม หรือส่งข้อความหาเราทางเพจด้านล่าง</li>
 </ol>
-<p>โพสต์ที่เผยแพร่แล้วจะยังอยู่บน Facebook จนกว่าผู้ดูแลเพจจะลบบนเพจ</p>
+<p>โพสต์ที่เผยแพร่แล้วจะยังอยู่บน Facebook, Instagram และ YouTube จนกว่าผู้ดูแลจะลบที่นั่น</p>
 
 <h2>การเปลี่ยนแปลงนโยบาย</h2>
 <p>ถ้าวิธีใช้ข้อมูลเปลี่ยน เราจะแก้หน้านี้และเปลี่ยนวันที่ด้านบน</p>
@@ -54,35 +61,41 @@ main{max-width:720px;margin:0 auto;padding:48px 22px 72px}h1{font-size:30px;line
 <hr>
 <section lang="en" id="en">
 <h1>Privacy Policy</h1>
-<p class="d">Mood to Know Bot · Effective December 28, 2026</p>
-<p>Mood to Know Bot is a private tool used by a Page administrator to send videos and text from their own computer to the Facebook Pages they manage. It is not offered to the public, and members of the public cannot log in to it.</p>
+<p class="d">Mood to Know Bot · Effective December 29, 2026</p>
+<p>Mood to Know Bot is a private tool used by a Page administrator to send videos and text from their own computer to the Facebook Pages, linked Instagram accounts and YouTube channel they manage. On the Google consent screen the app is named Mood To Know. It is not offered to the public, and members of the public cannot log in to it.</p>
 <h2>Data we use</h2>
 <ul>
 <li>The names and IDs of the Pages the administrator connects, and the administrator's tasks on those Pages</li>
 <li>Page access tokens issued by Facebook after the administrator gives permission</li>
-<li>The videos, post text and comments the administrator chooses to send</li>
+<li>The names and IDs of Instagram accounts linked to those Pages</li>
+<li>The name and ID of the YouTube channel, the client ID, client secret and the refresh token issued by Google after the administrator gives permission</li>
+<li>The videos, cover images, post text and comments the administrator chooses to send</li>
 <li>The status, ID and link of posts sent through the app</li>
 </ul>
 <p>The app does not store the names, profiles, messages or comments of Page followers or viewers. Permission to read Page content is requested only so the app can add a source comment under the Page's own post.</p>
+<h2>YouTube</h2>
+<p>The app uses YouTube API Services only to upload the videos and cover images the administrator chooses, show the name of the connected channel, and check whether an upload succeeded. It does not read data about viewers or subscribers. Use of YouTube is subject to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <h2>How we use it</h2>
-<p>To list the Pages to choose from, send posts and comments when the administrator asks, and check whether a post succeeded. We do not use the data for advertising or profiling, and we do not sell it.</p>
+<p>To show the connected Pages and channel, send posts and comments when the administrator asks, and check whether a post succeeded. We do not use the data for advertising or profiling, and we do not sell it.</p>
 <h2>Storage</h2>
-<p>Data is kept only on the administrator's computer; the app has no central server. Page access tokens are encrypted with the administrator's Windows account. The app secret and the personal token used when connecting are not saved.</p>
+<p>Data is kept only on the administrator's computer; the app has no central server. Page access tokens, the Google client secret and the Google refresh token are encrypted with the administrator's Windows account. The Meta app secret and the personal token used when connecting are not saved.</p>
 <h2>Sharing</h2>
 <ul>
-<li><b>Meta (Facebook)</b> receives the videos, text and comments the administrator chooses to post.</li>
-<li><b>Anthropic (Claude)</b> helps draft post text from the video script and the administrator's own draft. Page tokens and follower data are not sent.</li>
+<li><b>Google (YouTube)</b> receives the videos, cover images, titles and descriptions the administrator chooses to post.</li>
+<li><b>Meta (Facebook and Instagram)</b> receives the videos, cover images, text and comments the administrator chooses to post.</li>
+<li><b>Anthropic (Claude)</b> helps draft post text from the video script and the administrator's own draft. Tokens, data obtained from YouTube and follower data are not sent.</li>
 </ul>
 <p>We share nothing else unless the law requires it.</p>
 <h2>Retention</h2>
-<p>Page tokens are kept until the administrator removes the Page. Drafts and post links stay on the computer until the administrator deletes them.</p>
+<p>Tokens are kept until the administrator removes the Page or channel. Drafts and post links stay on the computer until the administrator deletes them.</p>
 <h2 id="delete-en">Deleting data and withdrawing access</h2>
 <ol>
 <li>In the program, open Settings (ตั้งค่า) and press Remove (เอาออก) twice on the Page. Its token is deleted from the computer.</li>
 <li>In your Facebook account settings, open Apps and Websites or Business Integrations and remove Mood to Know Bot.</li>
+<li>For YouTube, open Settings and press Remove twice on the channel. The keys are deleted and the app asks Google to withdraw access. You can also withdraw it at <a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.</li>
 <li>To delete saved drafts and post links too, delete <code>posts.json</code> in the program folder, or message our Page using the link below.</li>
 </ol>
-<p>Published posts stay on Facebook until a Page administrator deletes them there.</p>
+<p>Published posts stay on Facebook, Instagram and YouTube until the administrator deletes them there.</p>
 <h2>Changes</h2>
 <p>If the way we use data changes, we will update this page and the date above.</p>
 <h2>Contact</h2>
